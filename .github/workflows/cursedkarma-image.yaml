@@ -1,6 +1,6 @@
 name: Build cursedkarma image
 
-# The fork's own image: v3.7.x plus server-side ECH and the patched quic-go, for the cursedkarma
+# The fork's own image: v3.8.x plus server-side ECH and the patched quic-go, for the cursedkarma
 # saltbox (amd64 only).
 on:
   push:
@@ -36,7 +36,7 @@ jobs:
           platforms: linux/amd64
           push: true
           build-args: |
-            VERSION=3.7.18-cursedkarma
+            VERSION=3.8.0-cursedkarma
           tags: |
             ghcr.io/${{ github.repository_owner }}/traefik:cursedkarma
             ghcr.io/${{ github.repository_owner }}/traefik:cursedkarma-${{ github.sha }}
