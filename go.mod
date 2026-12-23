@@ -434,4 +434,4 @@ replace (
 // tencentcloud uses monorepo with multimodule but the go.mod files are incomplete.
 exclude github.com/tencentcloud/tencentcloud-sdk-go v3.0.83+incompatible
 
-replace github.com/quic-go/quic-go => github.com/giorgiobrullo/quic-go v0.0.0-20261130215557-e9373a756d7a
+replace github.com/quic-go/quic-go => github.com/giorgiobrullo/quic-go v0.0.0-20261223144316-9247fcfa5449
